@@ -1,0 +1,9 @@
+[submodule "auth-service"]
+	path = auth-service
+	url = git@github.com:Dmitriy4565/auth-service.git
+[submodule "hackaton-autumn-2025"]
+	path = hackaton-autumn-2025
+	url = git@github.com:eugek0/hackaton-autumn-2025.git
+[submodule "client"]
+	path = client
+	url = git@github.com:eugek0/hackaton-autumn-2025.git
